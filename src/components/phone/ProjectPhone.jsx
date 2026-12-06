@@ -188,11 +188,14 @@ function ProjectPhoneComponent({
                 <div
                   key={image.alt ?? image.src}
                   className={`project-phone-slide project-phone-slide-media${isSplash ? " is-splash" : ""}`}
+                  style={
+                    image.background ? { background: image.background } : undefined
+                  }
                 >
                   {isSplash ? (
                     <div className="project-phone-splash">
                       <img
-                        className="project-phone-logo"
+                        className={`project-phone-logo${image.wideLogo ? " is-wide" : ""}`}
                         src={image.src}
                         alt={image.alt ?? project.title}
                         loading="lazy"

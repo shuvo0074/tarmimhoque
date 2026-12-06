@@ -1329,6 +1329,11 @@ h3 {
   display: block;
 }
 
+.project-phone-logo.is-wide {
+  width: 82%;
+  aspect-ratio: auto;
+}
+
 .project-phone-actions {
   position: absolute;
   left: 0.45rem;

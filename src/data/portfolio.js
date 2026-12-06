@@ -11,6 +11,10 @@ import kothamalaAppImage from "../assets/project_images/kothamala.png";
 import kothamalaLogoImage from "../assets/project_images/kothamala_logo.png";
 import benjiLogoImage from "../assets/project_images/benji_logo.webp";
 import benjiAppImage from "../assets/project_images/benji_ss.png";
+import bakhtiarWebImage from "../assets/project_images/bakhtiar_web.png";
+import bakhtiarLogoImage from "../assets/project_images/bakhtiar_logo.png";
+import juteraWebImage from "../assets/project_images/jutera_web.png";
+import juteraLogoImage from "../assets/project_images/jutera_logo.webp";
 
 export const NAV_ITEMS = [
   { href: "#about", label: "About" },
@@ -150,6 +154,44 @@ export const PROJECTS = [
             url: "https://apps.apple.com/us/app/convay/id6444846555",
           },
         ],
+      },
+    ],
+  },
+  {
+    title: "Bakhtiar Hossain",
+    body: "Portfolio site for an artist and musician, showcasing music, paintings, photography, books, and endorsements.",
+    tags: ["React.js", "Vite", "Portfolio"],
+    visible: true,
+    images: [
+      {
+        src: bakhtiarWebImage,
+        alt: "Bakhtiar Hossain website screenshot",
+      },
+      {
+        src: bakhtiarLogoImage,
+        alt: "Bakhtiar Hossain logo",
+        background: "#141414",
+        wideLogo: true,
+        buttons: [
+          { label: "Visit Website", url: "https://bakhtiarhossain.com/" },
+        ],
+      },
+    ],
+  },
+  {
+    title: "JUTERA",
+    body: "Brand and catalogue site for premium handcrafted jute lifestyle products from Bangladesh.",
+    tags: ["React.js", "Vite", "Brand Site"],
+    visible: true,
+    images: [
+      {
+        src: juteraWebImage,
+        alt: "JUTERA website screenshot",
+      },
+      {
+        src: juteraLogoImage,
+        alt: "JUTERA logo",
+        buttons: [{ label: "Visit JUTERA", url: "https://juterabd.com/" }],
       },
     ],
   },
