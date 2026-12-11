@@ -264,26 +264,26 @@ export const PROJECTS = [
     ],
   },
   {
-    title: "OTORide Operator App",
+    title: "Fleet Manager 2.0",
     body: "Fleet management app for operators to monitor vehicles in realtime, run bulk hardware commands, manage tasks, and act on AI-driven fleet insights.",
     tags: ["Flutter", "Fleet Ops", "IoT"],
     visible: true,
     images: [
       {
         src: otorideOperatorAppImage1,
-        alt: "OTORide Operator app screenshot 1",
+        alt: "Fleet Manager 2.0 screenshot 1",
       },
       {
         src: otorideOperatorAppImage2,
-        alt: "OTORide Operator app screenshot 2",
+        alt: "Fleet Manager 2.0 screenshot 2",
       },
       {
         src: otorideOperatorAppImage3,
-        alt: "OTORide Operator app screenshot 3",
+        alt: "Fleet Manager 2.0 screenshot 3",
       },
       {
         src: otorideOperatorLogoImage,
-        alt: "OTORide Operator App logo",
+        alt: "Fleet Manager 2.0 logo",
         buttons: [
           {
             label: "Play Store",
