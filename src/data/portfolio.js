@@ -15,6 +15,14 @@ import bakhtiarWebImage from "../assets/project_images/bakhtiar_web.png";
 import bakhtiarLogoImage from "../assets/project_images/bakhtiar_logo.png";
 import juteraWebImage from "../assets/project_images/jutera_web.png";
 import juteraLogoImage from "../assets/project_images/jutera_logo.webp";
+import otorideRiderAppImage1 from "../assets/project_images/otoride_rider_app_1.png";
+import otorideRiderAppImage2 from "../assets/project_images/otoride_rider_app_2.png";
+import otorideRiderAppImage3 from "../assets/project_images/otoride_rider_app_3.png";
+import otorideRiderLogoImage from "../assets/project_images/otoride_rider_logo.jpg";
+import otorideOperatorAppImage1 from "../assets/project_images/otoride_operator_app_1.png";
+import otorideOperatorAppImage2 from "../assets/project_images/otoride_operator_app_2.png";
+import otorideOperatorAppImage3 from "../assets/project_images/otoride_operator_app_3.png";
+import otorideOperatorLogoImage from "../assets/project_images/otoride_operator_logo.png";
 
 export const NAV_ITEMS = [
   { href: "#about", label: "About" },
@@ -216,6 +224,74 @@ export const PROJECTS = [
           {
             label: "App Store",
             url: "https://apps.apple.com/us/app/skootel-scooter-sharing/id6615074657",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    title: "OTORide: Mobility OS",
+    body: "Shared mobility rider app for e-scooters, e-bikes, and mopeds, with QR unlocks, group rides, reservations, ride passes, and AI-powered support.",
+    tags: ["Flutter", "Google Maps", "Payments"],
+    visible: true,
+    images: [
+      {
+        src: otorideRiderAppImage1,
+        alt: "OTORide rider app screenshot 1",
+      },
+      {
+        src: otorideRiderAppImage2,
+        alt: "OTORide rider app screenshot 2",
+      },
+      {
+        src: otorideRiderAppImage3,
+        alt: "OTORide rider app screenshot 3",
+      },
+      {
+        src: otorideRiderLogoImage,
+        alt: "OTORide logo",
+        buttons: [
+          {
+            label: "Play Store",
+            url: "https://play.google.com/store/apps/details?id=com.otoride.go",
+          },
+          {
+            label: "App Store",
+            url: "https://apps.apple.com/us/app/otoride-mobility-os/id6761101839",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    title: "OTORide Operator App",
+    body: "Fleet management app for operators to monitor vehicles in realtime, run bulk hardware commands, manage tasks, and act on AI-driven fleet insights.",
+    tags: ["Flutter", "Fleet Ops", "IoT"],
+    visible: true,
+    images: [
+      {
+        src: otorideOperatorAppImage1,
+        alt: "OTORide Operator app screenshot 1",
+      },
+      {
+        src: otorideOperatorAppImage2,
+        alt: "OTORide Operator app screenshot 2",
+      },
+      {
+        src: otorideOperatorAppImage3,
+        alt: "OTORide Operator app screenshot 3",
+      },
+      {
+        src: otorideOperatorLogoImage,
+        alt: "OTORide Operator App logo",
+        buttons: [
+          {
+            label: "Play Store",
+            url: "https://play.google.com/store/apps/details?id=com.otoride.operatorapp",
+          },
+          {
+            label: "App Store",
+            url: "https://apps.apple.com/us/app/fleet-manager-2-0/id1588617371",
           },
         ],
       },
